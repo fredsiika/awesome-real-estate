@@ -1,13 +1,22 @@
+# Awesome Real Estate [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of awesome real estate related resources and projects
+
+
+## Contents
+
+
+- [Accelerators / Venture Funds](#accelerators--venture-funds)
 - [Github projects](#github-projects)
-  - [Resources](#resources)
-    - [Blogs](#blogs)
-    - [Events](#events)
-    - [Podcasts](#podcasts)
-  - [Software](#software)
-    - [APIs](#apis)  
-    - [Lead Page Builders](#lead-page-builders)
-    - [Home Cost Calculators](#home-cost-calculators)
-  - [License](#license)
+- [Resources](#resources)
+  - [Blogs](#blogs)
+  - [Events](#events)
+  - [Podcasts](#podcasts)
+- [Software](#software)
+  - [APIs](#apis)
+  - [Lead Page Builders](#lead-page-builders)
+  - [Home Cost Calculators](#home-cost-calculators)
+- [License](#license)
 
 
 
